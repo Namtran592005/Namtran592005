@@ -11,14 +11,6 @@ AI extends my ability to build, iterate, and refine ideas.
 
 I believe that great software is not measured by complexity, but by the simplicity it leaves behind.
 
----
-
-License · [MIT](LICENSE)
-
----
-
-## Toolbox
-
 <p align="center">
   <img src="https://img.shields.io/badge/ASP.NET-111111?logo=dotnet&logoColor=white&style=flat-square" alt="ASP.NET">
   <img src="https://img.shields.io/badge/C%23-111111?logo=csharp&logoColor=white&style=flat-square" alt="C#">

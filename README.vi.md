@@ -11,14 +11,6 @@ AI mở rộng khả năng của tôi để xây dựng, lặp lại và hoàn t
 
 Tôi tin rằng phần mềm vĩ đại không được đo bằng độ phức tạp, mà bằng sự đơn giản mà nó để lại phía sau.
 
----
-
-Giấy phép · [MIT](LICENSE)
-
----
-
-## Công cụ
-
 <p align="center">
   <img src="https://img.shields.io/badge/ASP.NET-111111?logo=dotnet&logoColor=white&style=flat-square" alt="ASP.NET">
   <img src="https://img.shields.io/badge/C%23-111111?logo=csharp&logoColor=white&style=flat-square" alt="C#">
