@@ -1,7 +1,5 @@
 <div align="center">
 
-# Nam Trần
-
 > *Ideas deserve craftsmanship.*
 
 I explore technology through clarity, curiosity, and purpose.
@@ -11,7 +9,9 @@ AI extends my ability to build, iterate, and refine ideas.
 
 I believe that great software is not measured by complexity, but by the simplicity it leaves behind.
 
-<p align="center">
+<table align="center">
+  <tr>
+    <td align="center">
   <img src="https://img.shields.io/badge/ASP.NET-111111?logo=dotnet&logoColor=white&style=flat-square" alt="ASP.NET">
   <img src="https://img.shields.io/badge/C%23-111111?logo=csharp&logoColor=white&style=flat-square" alt="C#">
   <img src="https://img.shields.io/badge/TypeScript-111111?logo=typescript&logoColor=white&style=flat-square" alt="TypeScript">
@@ -29,7 +29,9 @@ I believe that great software is not measured by complexity, but by the simplici
   <img src="https://img.shields.io/badge/Windows-111111?logo=windows&logoColor=white&style=flat-square" alt="Windows">
   <img src="https://img.shields.io/badge/Office-111111?logo=microsoftword&logoColor=white&style=flat-square" alt="Office">
   <img src="https://img.shields.io/badge/Electron-111111?logo=electron&logoColor=white&style=flat-square" alt="Electron">
-</p>
+    </td>
+  </tr>
+</table>
 
 **English** · [Tiếng Việt](README.vi.md)
 

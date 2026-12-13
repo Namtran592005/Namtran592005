@@ -1,7 +1,5 @@
 <div align="center">
 
-# Nam Trần
-
 > *Ý tưởng xứng đáng với sự tỉ mỉ.*
 
 Tôi khám phá công nghệ thông qua sự rõ ràng, tò mò và mục đích.
@@ -11,7 +9,9 @@ AI mở rộng khả năng của tôi để xây dựng, lặp lại và hoàn t
 
 Tôi tin rằng phần mềm vĩ đại không được đo bằng độ phức tạp, mà bằng sự đơn giản mà nó để lại phía sau.
 
-<p align="center">
+<table align="center">
+  <tr>
+    <td align="center">
   <img src="https://img.shields.io/badge/ASP.NET-111111?logo=dotnet&logoColor=white&style=flat-square" alt="ASP.NET">
   <img src="https://img.shields.io/badge/C%23-111111?logo=csharp&logoColor=white&style=flat-square" alt="C#">
   <img src="https://img.shields.io/badge/TypeScript-111111?logo=typescript&logoColor=white&style=flat-square" alt="TypeScript">
@@ -29,7 +29,9 @@ Tôi tin rằng phần mềm vĩ đại không được đo bằng độ phức 
   <img src="https://img.shields.io/badge/Windows-111111?logo=windows&logoColor=white&style=flat-square" alt="Windows">
   <img src="https://img.shields.io/badge/Office-111111?logo=microsoftword&logoColor=white&style=flat-square" alt="Office">
   <img src="https://img.shields.io/badge/Electron-111111?logo=electron&logoColor=white&style=flat-square" alt="Electron">
-</p>
+    </td>
+  </tr>
+</table>
 
 [English](README.md) · **Tiếng Việt**
 
